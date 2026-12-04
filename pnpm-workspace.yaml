@@ -46,3 +46,4 @@ minimumReleaseAgeExclude:
   - '@rollup/rollup-win32-x64-msvc@4.68.4'
   - rollup@4.68.4
   - ember-power-calendar@2.0.2
+  - '@embroider/core@4.6.11'
