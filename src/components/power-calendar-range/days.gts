@@ -5,7 +5,7 @@ import { service } from '@ember/service';
 import emberPowerCalendarDayClasses, {
   type TDayClass,
 } from '../../helpers/ember-power-calendar-day-classes.ts';
-import { or } from 'ember-truth-helpers';
+import { eq, or } from 'ember-truth-helpers';
 import {
   isBetween,
   isSame,
@@ -29,6 +29,7 @@ import {
   weekdaysNames,
   weeks,
   handleDayKeyDown,
+  tabbableDayId,
   focusDate,
   handleClick,
   dayIsDisabled,
@@ -70,6 +71,7 @@ export default class PowerCalendarRangeDays extends Component<PowerCalendarRange
   @service declare powerCalendar: PowerCalendarService;
 
   @tracked focusedId: string | null = null;
+  @tracked lastFocusedId: string | null = null;
 
   didSetup = false;
   element: HTMLElement | undefined;
@@ -124,6 +126,10 @@ export default class PowerCalendarRangeDays extends Component<PowerCalendarRange
       day = add(day, 1, 'day');
     }
     return days;
+  }
+
+  get tabbableDayId(): string | null {
+    return tabbableDayId(this.weeks, this.focusedId, this.lastFocusedId);
   }
 
   get weeks(): Week[] {
@@ -384,6 +390,9 @@ export default class PowerCalendarRangeDays extends Component<PowerCalendarRange
 
   _updateFocused(id?: string | null) {
     this.focusedId = id ?? null;
+    if (id) {
+      this.lastFocusedId = id;
+    }
   }
 
   <template>
@@ -436,7 +445,7 @@ export default class PowerCalendarRangeDays extends Component<PowerCalendarRange
                 {{on "focus" this.handleDayFocus}}
                 {{on "blur" this.handleDayBlur}}
                 disabled={{day.isDisabled}}
-                tabindex={{if day.isFocused "0" "-1"}}
+                tabindex={{if (eq day.id this.tabbableDayId) "0" "-1"}}
                 aria-selected={{if day.isSelected "true"}}
               >
                 {{#if (has-block)}}
