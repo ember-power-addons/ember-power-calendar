@@ -1,5 +1,20 @@
 # Changelog
 
+## Release (2026-12-04)
+
+* ember-power-calendar 2.0.3 (patch)
+
+#### :bug: Bug Fix
+* `ember-power-calendar`
+  * [#697](https://github.com/ember-power-addons/ember-power-calendar/pull/697) Fix days grid not reachable by keyboard when no day is focused ([@mkszepp](https://github.com/mkszepp))
+
+#### :house: Internal
+* `ember-power-calendar`
+  * [#698](https://github.com/ember-power-addons/ember-power-calendar/pull/698) Update dependencies ([@mkszepp](https://github.com/mkszepp))
+
+#### Committers: 1
+- Markus Sanin ([@mkszepp](https://github.com/mkszepp))
+
 ## Release (2026-11-16)
 
 * ember-power-calendar 2.0.2 (patch)
