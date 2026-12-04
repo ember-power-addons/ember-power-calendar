@@ -396,7 +396,7 @@ export default class PowerCalendarRangeDays extends Component<PowerCalendarRange
   }
 
   <template>
-    {{! template-lint-disable no-invalid-interactive }}
+    {{! eslint-disable ember/template-no-invalid-interactive }}
     <div
       class="ember-power-calendar-days"
       data-power-calendar-id={{or

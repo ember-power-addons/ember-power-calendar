@@ -206,18 +206,10 @@ export function buildDay<T extends BaseCalendarAPI<T>>(
 ): PowerCalendarDay {
   const id = formatDate(date, 'YYYY-MM-DD');
 
-  let isDisabled = false;
-  if (typeof dayIsDisabledExtended === 'function') {
-    isDisabled = dayIsDisabledExtended(
-      date,
-      calendar,
-      minDate,
-      maxDate,
-      disabledDates,
-    );
-  } else {
-    isDisabled = dayIsDisabled(date, calendar, minDate, maxDate, disabledDates);
-  }
+  const isDisabled =
+    typeof dayIsDisabledExtended === 'function'
+      ? dayIsDisabledExtended(date, calendar, minDate, maxDate, disabledDates)
+      : dayIsDisabled(date, calendar, minDate, maxDate, disabledDates);
 
   return normalizeCalendarDay({
     id,

@@ -102,7 +102,7 @@ export default class HelpersTesting extends Component {
     <div class="calendar-in-dropdown">
       <BasicDropdown as |dropdown|>
         <dropdown.Trigger>
-          {{! template-lint-disable require-input-label }}
+          {{! eslint-disable ember/template-require-input-label }}
           <input value={{this.selected4Value}} name="date" readonly="true" />
         </dropdown.Trigger>
         <dropdown.Content class="dropdown-content">
