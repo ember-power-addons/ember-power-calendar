@@ -4,6 +4,7 @@ import {
   render,
   click,
   focus,
+  blur,
   triggerKeyEvent,
   type TestContext,
 } from '@ember/test-helpers';
@@ -827,6 +828,96 @@ module('Integration | Component | <PowerCalendar>', function (hooks) {
       (getRootNode(this.element) as unknown as ShadowRoot).activeElement,
       dayElement,
     );
+  });
+
+  test<Context>('Without any focused day, exactly one day is reachable with the keyboard (today by default)', async function (assert) {
+    const self = this;
+
+    this.onSelect = () => {};
+    await render<Context>(
+      <template>
+        <HostWrapper>
+          <PowerCalendar @onSelect={{self.onSelect}} as |calendar|>
+            <calendar.Nav />
+            <calendar.Days />
+          </PowerCalendar>
+        </HostWrapper>
+      </template>,
+    );
+
+    const root = getRootNode(this.element);
+    assert
+      .dom('.ember-power-calendar-day[tabindex="0"]', root)
+      .exists({ count: 1 }, 'exactly one day is a tab stop');
+    assert
+      .dom('.ember-power-calendar-day[data-date="2013-10-18"]', root)
+      .hasAttribute('tabindex', '0', 'today is the tab stop');
+  });
+
+  test<Context>('Without any focused day, the selected day is reachable with the keyboard', async function (assert) {
+    const self = this;
+
+    this.selected = new Date(2013, 9, 5);
+    this.onSelect = () => {};
+    await render<Context>(
+      <template>
+        <HostWrapper>
+          <PowerCalendar
+            @selected={{self.selected}}
+            @onSelect={{self.onSelect}}
+            as |calendar|
+          >
+            <calendar.Nav />
+            <calendar.Days />
+          </PowerCalendar>
+        </HostWrapper>
+      </template>,
+    );
+
+    const root = getRootNode(this.element);
+    assert
+      .dom('.ember-power-calendar-day[tabindex="0"]', root)
+      .exists({ count: 1 }, 'exactly one day is a tab stop');
+    assert
+      .dom('.ember-power-calendar-day[data-date="2013-10-05"]', root)
+      .hasAttribute('tabindex', '0', 'the selected day is the tab stop');
+  });
+
+  test<Context>('When the focus leaves the days, the last focused day stays reachable with the keyboard', async function (assert) {
+    const self = this;
+
+    this.onSelect = () => {};
+    await render<Context>(
+      <template>
+        <HostWrapper>
+          <PowerCalendar @onSelect={{self.onSelect}} as |calendar|>
+            <calendar.Nav />
+            <calendar.Days />
+          </PowerCalendar>
+        </HostWrapper>
+      </template>,
+    );
+
+    const root = getRootNode(this.element);
+    const dayElement = root.querySelector(
+      '.ember-power-calendar-day[data-date="2013-10-21"]',
+    ) as HTMLElement;
+
+    await focus(dayElement);
+    await blur(dayElement);
+
+    assert
+      .dom(dayElement)
+      .hasNoClass(
+        'ember-power-calendar-day--focused',
+        'the day is no longer marked as focused',
+      );
+    assert
+      .dom('.ember-power-calendar-day[tabindex="0"]', root)
+      .exists({ count: 1 }, 'exactly one day is a tab stop');
+    assert
+      .dom(dayElement)
+      .hasAttribute('tabindex', '0', 'the last focused day is the tab stop');
   });
 
   test<Context>('If a day is focused, it gets a special hasClass', async function (assert) {

@@ -158,6 +158,34 @@ export function focusDate(
   }
 }
 
+/**
+ * Returns the id of the day that acts as the grid's single tab stop
+ * (roving tabindex, see WAI-ARIA grid pattern), so the grid stays reachable
+ * by keyboard even when no day currently has focus.
+ *
+ * Priority: focused day > last focused day > selected day > today >
+ * first selectable day of the current month.
+ */
+export function tabbableDayId(
+  weeks: Week[],
+  focusedId: string | null,
+  lastFocusedId: string | null,
+): string | null {
+  const days = weeks.flatMap((w) => w.days).filter((d) => !d.isDisabled);
+  const findById = (id: string | null) =>
+    id ? days.find((d) => d.id === id) : undefined;
+  const currentMonthDays = days.filter((d) => d.isCurrentMonth);
+
+  const day =
+    findById(focusedId) ??
+    findById(lastFocusedId) ??
+    currentMonthDays.find((d) => d.isSelected) ??
+    currentMonthDays.find((d) => d.isToday) ??
+    currentMonthDays[0];
+
+  return day?.id ?? null;
+}
+
 export function buildDay<T extends BaseCalendarAPI<T>>(
   date: Date,
   today: Date,

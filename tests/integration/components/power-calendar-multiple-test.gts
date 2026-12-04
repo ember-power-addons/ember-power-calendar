@@ -508,4 +508,27 @@ module('Integration | Component | <PowerCalendarMultiple>', function (hooks) {
       )
       .isNotDisabled('The 22nd is disabled');
   });
+  test<Context>('Without any focused day, exactly one day of a multiple calendar is reachable with the keyboard', async function (assert) {
+    const self = this;
+
+    this.onSelect = () => {};
+    await render<Context>(
+      <template>
+        <HostWrapper>
+          <PowerCalendarMultiple @onSelect={{self.onSelect}} as |calendar|>
+            <calendar.Nav />
+            <calendar.Days />
+          </PowerCalendarMultiple>
+        </HostWrapper>
+      </template>,
+    );
+
+    const root = getRootNode(this.element);
+    assert
+      .dom('.ember-power-calendar-day[tabindex="0"]', root)
+      .exists({ count: 1 }, 'exactly one day is a tab stop');
+    assert
+      .dom('.ember-power-calendar-day[data-date="2013-10-18"]', root)
+      .hasAttribute('tabindex', '0', 'today is the tab stop');
+  });
 });
