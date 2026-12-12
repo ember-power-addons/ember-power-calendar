@@ -281,7 +281,7 @@ importers:
         version: 9.1.0
       ember-power-calendar-moment:
         specifier: ^1.0.4
-        version: 1.0.4(@babel/core@8.1.5)(@glint/template@1.11.1)(ember-power-calendar@2.0.2(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0))(moment@2.31.0)(supports-color@11.0.0)
+        version: 1.0.4(@babel/core@8.1.5)(@glint/template@1.11.1)(ember-power-calendar@2.0.3(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0))(moment@2.31.0)(supports-color@11.0.0)
       ember-qunit:
         specifier: ^9.2.1
         version: 9.2.1(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(qunit@3.0.0)
@@ -373,8 +373,8 @@ importers:
         specifier: ^7.29.13
         version: 7.29.17(supports-color@11.0.0)
       '@babel/eslint-parser':
-        specifier: ^7.29.13
-        version: 7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))
+        specifier: ^8.1.5
+        version: 8.1.5(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))
       '@babel/plugin-proposal-decorators':
         specifier: ^7.29.0
         version: 7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(supports-color@11.0.0)
@@ -503,7 +503,7 @@ importers:
         version: 10.1.9(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))
       eslint-plugin-ember:
         specifier: ^13.11.10
-        version: 13.11.10(@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3)
+        version: 13.11.10(@babel/eslint-parser@8.1.5(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3)
       eslint-plugin-n:
         specifier: ^17.24.0
         version: 17.24.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3)
@@ -584,13 +584,6 @@ packages:
   '@babel/core@8.1.5':
     resolution: {integrity: sha512-dBFtRw4siLWYIs59nSIwq8aCVjAADJa1Y/J26p1Wo5DOn0dZP946eXqHcqG3+vsHPF7qsJNLHBkRvzB9nOW23w==}
     engines: {node: ^22.18.0 || >=24.11.0}
-
-  '@babel/eslint-parser@7.29.17':
-    resolution: {integrity: sha512-sJGKbE6JM6uJ89ISu/CElYDl1p1Ix3AMkH22iMlLhsPINmVIBxNLgTjQvGahCB0rTuzuH07M2LbHklVxFet9Qw==}
-    engines: {node: ^10.13.0 || ^12.13.0 || >=14.0.0}
-    peerDependencies:
-      '@babel/core': ^7.11.0
-      eslint: ^7.5.0 || ^8.0.0 || ^9.0.0
 
   '@babel/eslint-parser@8.1.5':
     resolution: {integrity: sha512-valPAUdNCdijlV2TcRZeA+d5e1Q4F8yqEX8xNV//Qe11l7QVdiSCq1Pj3Ey874MLzWpYQuWCNwG8TboC3jIDFw==}
@@ -1740,9 +1733,6 @@ packages:
     peerDependencies:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
-
-  '@nicolo-ribaudo/eslint-scope-5-internals@5.1.1-v1':
-    resolution: {integrity: sha512-54/JRvkLIzzDWshCWfuhadfrfZVPiElY8Fcgmg1HroEly/EDSszzhBAsarCux+D/kOslTRquNzuyGSmUSTTHGg==}
 
   '@nodelib/fs.scandir@2.1.5':
     resolution: {integrity: sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g==}
@@ -3761,8 +3751,8 @@ packages:
       moment-timezone:
         optional: true
 
-  ember-power-calendar@2.0.2:
-    resolution: {integrity: sha512-jeZouGdBsbxiXv8voAU2lyUODkqI287sLCq4WelUnkBpgx8I4S8xayidB/VjDRkPwBzt8LSU1HJF7HeQMeCSlQ==}
+  ember-power-calendar@2.0.3:
+    resolution: {integrity: sha512-TzfHQQIFrnzS0T+JeQvEePQwN0ZjkfUGUUY7/JczlrFADHB9NSJGkn8xr/IujzMQlMNNo8VFfbZAMRzSRFJvyw==}
     peerDependencies:
       '@ember/test-helpers': ^5.0.0
       '@glimmer/component': ^2.0.0
@@ -3988,10 +3978,6 @@ packages:
     peerDependencies:
       eslint: '>=8.38.0'
 
-  eslint-scope@5.1.1:
-    resolution: {integrity: sha512-2NxwbF/hZ0KpepYN0cNbo+FN6XoK7GaHlQhgx/hIZl6Va0bF45RQOOwhLIy8lQDbuCiadSLCBnH2CFYquit5bw==}
-    engines: {node: '>=8.0.0'}
-
   eslint-scope@8.4.0:
     resolution: {integrity: sha512-sNXOfKCn74rt8RICKMvJS7XKV/Xk9kA7DyJr8mJik3S7Cwgy3qlkkmyS2uQB3jiJg6VNdZd/pDBJu0nvG2NlTg==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
@@ -4067,10 +4053,6 @@ packages:
 
   esrecurse@4.3.0:
     resolution: {integrity: sha512-KmfKL3b6G+RXvP8N1vr3Tq1kL/oCFgn2NYXEtqP8/L3pKapUA4G8cFVaoF3SU323CD4XypR/ffioHmkti6/Tag==}
-    engines: {node: '>=4.0'}
-
-  estraverse@4.3.0:
-    resolution: {integrity: sha512-39nnKffWz8xN1BU/2c79n9nB9HDzo0niYUqx6xyqUnyoAnQyyWpOTdZEeiCch8BBu515t4wp9ZmgVfVhn9EBpw==}
     engines: {node: '>=4.0'}
 
   estraverse@5.3.0:
@@ -7063,13 +7045,13 @@ snapshots:
       obug: 3.0.0
       verkit: 0.5.0
 
-  '@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))':
+  '@babel/eslint-parser@8.1.5(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))':
     dependencies:
       '@babel/core': 7.29.17(supports-color@11.0.0)
-      '@nicolo-ribaudo/eslint-scope-5-internals': 5.1.1-v1
       eslint: 9.39.5(jiti@2.7.0)(supports-color@11.0.0)
-      eslint-visitor-keys: 2.1.0
-      semver: 6.3.2
+      eslint-scope: 9.1.2
+      eslint-visitor-keys: 5.0.1
+      verkit: 0.5.0
 
   '@babel/eslint-parser@8.1.5(@babel/core@8.1.5)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))':
     dependencies:
@@ -9268,10 +9250,6 @@ snapshots:
       '@emnapi/runtime': 1.10.0
       '@tybys/wasm-util': 0.10.5
     optional: true
-
-  '@nicolo-ribaudo/eslint-scope-5-internals@5.1.1-v1':
-    dependencies:
-      eslint-scope: 5.1.1
 
   '@nodelib/fs.scandir@2.1.5':
     dependencies:
@@ -11548,7 +11526,7 @@ snapshots:
       - '@glint/template'
       - supports-color
 
-  ember-eslint-parser@0.16.1(@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(typescript@6.0.3):
+  ember-eslint-parser@0.16.1(@babel/eslint-parser@8.1.5(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(typescript@6.0.3):
     dependencies:
       '@glimmer/syntax': 0.97.0
       '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@6.0.3)
@@ -11559,7 +11537,7 @@ snapshots:
       mathml-tag-names: 4.0.0
       svg-tags: 1.0.0
     optionalDependencies:
-      '@babel/eslint-parser': 7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))
+      '@babel/eslint-parser': 8.1.5(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))
       '@typescript-eslint/parser': 8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
     transitivePeerDependencies:
       - typescript
@@ -11622,11 +11600,11 @@ snapshots:
       - '@glint/template'
       - supports-color
 
-  ember-power-calendar-moment@1.0.4(@babel/core@8.1.5)(@glint/template@1.11.1)(ember-power-calendar@2.0.2(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0))(moment@2.31.0)(supports-color@11.0.0):
+  ember-power-calendar-moment@1.0.4(@babel/core@8.1.5)(@glint/template@1.11.1)(ember-power-calendar@2.0.3(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0))(moment@2.31.0)(supports-color@11.0.0):
     dependencies:
       '@embroider/addon-shim': 1.11.0
       '@embroider/macros': 1.21.4(@babel/core@8.1.5)(@glint/template@1.11.1)(supports-color@11.0.0)
-      ember-power-calendar: 2.0.2(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0)
+      ember-power-calendar: 2.0.3(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0)
     optionalDependencies:
       moment: 2.31.0
     transitivePeerDependencies:
@@ -11634,7 +11612,7 @@ snapshots:
       - '@glint/template'
       - supports-color
 
-  ember-power-calendar@2.0.2(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0):
+  ember-power-calendar@2.0.3(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0):
     dependencies:
       '@ember/test-helpers': 5.8.1(@babel/core@8.1.5)
       '@embroider/addon-shim': 1.11.0
@@ -11642,7 +11620,7 @@ snapshots:
       '@glimmer/component': 2.2.1
       decorator-transforms: 2.4.0(@babel/core@8.1.5)
       ember-concurrency: 5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1)
-      ember-element-helper: 0.8.8
+      ember-element-helper: 1.0.0(@babel/core@8.1.5)(@glint/template@1.11.1)(supports-color@11.0.0)
       ember-modifier: 4.3.0(@babel/core@8.1.5)
       ember-truth-helpers: 5.0.0
     transitivePeerDependencies:
@@ -11860,14 +11838,14 @@ snapshots:
     optionalDependencies:
       unrs-resolver: 1.13.0
 
-  eslint-plugin-ember@13.11.10(@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3):
+  eslint-plugin-ember@13.11.10(@babel/eslint-parser@8.1.5(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3):
     dependencies:
       '@ember-data/rfc395-data': 0.0.4
       aria-query: 5.3.2
       axobject-query: 4.1.0
       css-tree: 3.2.1
       editorconfig: 3.0.2
-      ember-eslint-parser: 0.16.1(@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(typescript@6.0.3)
+      ember-eslint-parser: 0.16.1(@babel/eslint-parser@8.1.5(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(typescript@6.0.3)
       ember-rfc176-data: 0.3.18
       eslint: 9.39.5(jiti@2.7.0)(supports-color@11.0.0)
       eslint-utils: 3.0.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))
@@ -11981,11 +11959,6 @@ snapshots:
       '@eslint-community/eslint-utils': 4.10.1(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))
       eslint: 9.39.5(jiti@2.7.0)(supports-color@11.0.0)
       requireindex: 1.2.0
-
-  eslint-scope@5.1.1:
-    dependencies:
-      esrecurse: 4.3.0
-      estraverse: 4.3.0
 
   eslint-scope@8.4.0:
     dependencies:
@@ -12118,8 +12091,6 @@ snapshots:
   esrecurse@4.3.0:
     dependencies:
       estraverse: 5.3.0
-
-  estraverse@4.3.0: {}
 
   estraverse@5.3.0: {}
 
