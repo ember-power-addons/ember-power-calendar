@@ -281,7 +281,7 @@ importers:
         version: 9.1.0
       ember-power-calendar-moment:
         specifier: ^1.0.4
-        version: 1.0.4(@babel/core@8.1.5)(@glint/template@1.11.1)(ember-power-calendar@2.0.2(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0))(moment@2.31.0)(supports-color@11.0.0)
+        version: 1.0.4(@babel/core@8.1.5)(@glint/template@1.11.1)(ember-power-calendar@2.0.3(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0))(moment@2.31.0)(supports-color@11.0.0)
       ember-qunit:
         specifier: ^9.2.1
         version: 9.2.1(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(qunit@3.0.0)
@@ -536,7 +536,7 @@ importers:
         version: 1.108.2
       shiki:
         specifier: ^4.6.0
-        version: 4.6.0
+        version: 4.6.1
       stylelint:
         specifier: ^18.2.0
         version: 18.2.0
@@ -2360,32 +2360,32 @@ packages:
   '@sec-ant/readable-stream@0.4.1':
     resolution: {integrity: sha512-831qok9r2t8AlxLko40y2ebgSDhenenCatLVeW/uBtnHPyhHOvG0C7TvfgecV+wHzIm5KUICgzmVpWS+IMEAeg==}
 
-  '@shikijs/core@4.6.0':
-    resolution: {integrity: sha512-bfd4OKgvoyXYiYmMRuleA656P4V7M/Du9lcTl38Ngm6KszMj7bq4J1IGZwSYR4c95Tv5UQALtYNWUwaI9UT3xw==}
+  '@shikijs/core@4.6.1':
+    resolution: {integrity: sha512-uYEPnOiM5pR40dS6J1GpG3iL36M3VW884FTArGwI9rDqo9rYcEVyHhNHxiXVh/z0K3kcUC/m3cBVlQtzGCO/Ig==}
     engines: {node: '>=20'}
 
-  '@shikijs/engine-javascript@4.6.0':
-    resolution: {integrity: sha512-K0oqxFoL+kEMdz89mHLFO15Tsbv3kFZ6WR1cXZKMvLSc+oqaM00A6pyga1qSeXB22dP0tTiSApRcGBaKWsEccg==}
+  '@shikijs/engine-javascript@4.6.1':
+    resolution: {integrity: sha512-d7Vncc6tOchNie/VwtPpGZwQkG3JObZssJW0Hx9/0aPYYxmYCHznV5nwr8UkYOIDqBcPgAluLQyVlvPnJCSpaQ==}
     engines: {node: '>=20'}
 
-  '@shikijs/engine-oniguruma@4.6.0':
-    resolution: {integrity: sha512-aggd6Q7SuJOXNnsUbfG2XesxBJKBMAw/PDTUo9PyRjMaaJJ2dNrI+q0C+25ARXAK9yLHAlwxc9oRT2u68YKZ7w==}
+  '@shikijs/engine-oniguruma@4.6.1':
+    resolution: {integrity: sha512-wunjYWBE9BPCWoGzS/kKFBJ9u0sX1a9nnxngZVXqvkF4/VwYwNmeBGxGKh329jNW6Y1U1B5mNyySedWVMPIPbA==}
     engines: {node: '>=20'}
 
-  '@shikijs/langs@4.6.0':
-    resolution: {integrity: sha512-1yMEX3oCVV54LUq/ovfpRkDQoYDkcvjSWFFa/YLUDMiSoRzMi2uxLJYbv41ahT8Lu9lFMaa7hecd3Q39trqUyg==}
+  '@shikijs/langs@4.6.1':
+    resolution: {integrity: sha512-i03/MF+GCF4BlafJuojpJEcq6oDXNSRJ3BECJbts/C+s/EZG7m/T76RVxzOZloiKgxLyEt4pmfOvXgl2fJno7Q==}
     engines: {node: '>=20'}
 
-  '@shikijs/primitive@4.6.0':
-    resolution: {integrity: sha512-c54+TQEo9ToqgfL/AU8FpjnV09+GA9Oa7M5ROkkXteZfp5XzpAJGXjjvZQFQioJOwm/w/6Z3lIzQstAkl8coag==}
+  '@shikijs/primitive@4.6.1':
+    resolution: {integrity: sha512-iOKuil68JfiDNmdbPojpOCv0tuznlJVy2vQJv5RBrREw7mpQIedcvzMLjk+kWoHzIor80Xqq2BEv30QFnhc4fQ==}
     engines: {node: '>=20'}
 
-  '@shikijs/themes@4.6.0':
-    resolution: {integrity: sha512-qHAVAs80RiGD+IRuH9G+JPDOEc9A/kHsng4EzCUCwB9bLzW6Z0y9WETh2YyCcADJBmfrIaJ1Jp7KBNP6FHkgtQ==}
+  '@shikijs/themes@4.6.1':
+    resolution: {integrity: sha512-o2HwYlLvvxmVug8UGrCTrMhgRhNSya393fgH5gZR2KKthhAUCmTHmUdME/qIGtSKlmWCtyoi8CCTjtpFEdTJJA==}
     engines: {node: '>=20'}
 
-  '@shikijs/types@4.6.0':
-    resolution: {integrity: sha512-+ENG1adsKt/X7cRYw1Nl7BEpBmPOjmQ7bR/eGmHuMlT8gtOFf3KEi5l31DJYyAWhW6Y6bjP1plU7FmaxWGENFw==}
+  '@shikijs/types@4.6.1':
+    resolution: {integrity: sha512-0YTw9HSOBrPd+z8JzPr/z5HUWd8MqDDnud3zPtovcjtn+qxdEr03eWNRIN63PFDPZHfWeDEsi1J8r15LuENaPA==}
     engines: {node: '>=20'}
 
   '@shikijs/vscode-textmate@10.1.0':
@@ -3761,8 +3761,8 @@ packages:
       moment-timezone:
         optional: true
 
-  ember-power-calendar@2.0.2:
-    resolution: {integrity: sha512-jeZouGdBsbxiXv8voAU2lyUODkqI287sLCq4WelUnkBpgx8I4S8xayidB/VjDRkPwBzt8LSU1HJF7HeQMeCSlQ==}
+  ember-power-calendar@2.0.3:
+    resolution: {integrity: sha512-TzfHQQIFrnzS0T+JeQvEePQwN0ZjkfUGUUY7/JczlrFADHB9NSJGkn8xr/IujzMQlMNNo8VFfbZAMRzSRFJvyw==}
     peerDependencies:
       '@ember/test-helpers': ^5.0.0
       '@glimmer/component': ^2.0.0
@@ -6137,8 +6137,8 @@ packages:
   shellwords@0.1.1:
     resolution: {integrity: sha512-vFwSUfQvqybiICwZY5+DAWIPLKsWO31Q91JSKl3UYv+K5c2QRPzn0qzec6QPu1Qc9eHYItiP3NdJqNVqetYAww==}
 
-  shiki@4.6.0:
-    resolution: {integrity: sha512-imjLsVHgPuWhvpU3P+zOekvMYqnel7QmKsFC4Sn0fCuAvaaalBsxwKEsrU8Ko5BdFnZA6Go/8a0RzahS634UgA==}
+  shiki@4.6.1:
+    resolution: {integrity: sha512-5DTMpgkOtBExDcBueXJZ/KcJ9CJtmrlg43cRn/5NMpAHqVfArgwFWatKpG4aJw48t3lv+/8edZ/i/ieYpzaIRA==}
     engines: {node: '>=20'}
 
   side-channel-list@1.0.1:
@@ -9714,40 +9714,40 @@ snapshots:
 
   '@sec-ant/readable-stream@0.4.1': {}
 
-  '@shikijs/core@4.6.0':
+  '@shikijs/core@4.6.1':
     dependencies:
-      '@shikijs/primitive': 4.6.0
-      '@shikijs/types': 4.6.0
+      '@shikijs/primitive': 4.6.1
+      '@shikijs/types': 4.6.1
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
       hast-util-to-html: 9.0.7
 
-  '@shikijs/engine-javascript@4.6.0':
+  '@shikijs/engine-javascript@4.6.1':
     dependencies:
-      '@shikijs/types': 4.6.0
+      '@shikijs/types': 4.6.1
       '@shikijs/vscode-textmate': 10.1.0
       oniguruma-to-es: 4.3.6
 
-  '@shikijs/engine-oniguruma@4.6.0':
+  '@shikijs/engine-oniguruma@4.6.1':
     dependencies:
-      '@shikijs/types': 4.6.0
+      '@shikijs/types': 4.6.1
       '@shikijs/vscode-textmate': 10.1.0
 
-  '@shikijs/langs@4.6.0':
+  '@shikijs/langs@4.6.1':
     dependencies:
-      '@shikijs/types': 4.6.0
+      '@shikijs/types': 4.6.1
 
-  '@shikijs/primitive@4.6.0':
+  '@shikijs/primitive@4.6.1':
     dependencies:
-      '@shikijs/types': 4.6.0
+      '@shikijs/types': 4.6.1
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
 
-  '@shikijs/themes@4.6.0':
+  '@shikijs/themes@4.6.1':
     dependencies:
-      '@shikijs/types': 4.6.0
+      '@shikijs/types': 4.6.1
 
-  '@shikijs/types@4.6.0':
+  '@shikijs/types@4.6.1':
     dependencies:
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
@@ -11622,11 +11622,11 @@ snapshots:
       - '@glint/template'
       - supports-color
 
-  ember-power-calendar-moment@1.0.4(@babel/core@8.1.5)(@glint/template@1.11.1)(ember-power-calendar@2.0.2(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0))(moment@2.31.0)(supports-color@11.0.0):
+  ember-power-calendar-moment@1.0.4(@babel/core@8.1.5)(@glint/template@1.11.1)(ember-power-calendar@2.0.3(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0))(moment@2.31.0)(supports-color@11.0.0):
     dependencies:
       '@embroider/addon-shim': 1.11.0
       '@embroider/macros': 1.21.4(@babel/core@8.1.5)(@glint/template@1.11.1)(supports-color@11.0.0)
-      ember-power-calendar: 2.0.2(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0)
+      ember-power-calendar: 2.0.3(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0)
     optionalDependencies:
       moment: 2.31.0
     transitivePeerDependencies:
@@ -11634,7 +11634,7 @@ snapshots:
       - '@glint/template'
       - supports-color
 
-  ember-power-calendar@2.0.2(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0):
+  ember-power-calendar@2.0.3(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0):
     dependencies:
       '@ember/test-helpers': 5.8.1(@babel/core@8.1.5)
       '@embroider/addon-shim': 1.11.0
@@ -11642,7 +11642,7 @@ snapshots:
       '@glimmer/component': 2.2.1
       decorator-transforms: 2.4.0(@babel/core@8.1.5)
       ember-concurrency: 5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1)
-      ember-element-helper: 0.8.8
+      ember-element-helper: 1.0.0(@babel/core@8.1.5)(@glint/template@1.11.1)(supports-color@11.0.0)
       ember-modifier: 4.3.0(@babel/core@8.1.5)
       ember-truth-helpers: 5.0.0
     transitivePeerDependencies:
@@ -14324,14 +14324,14 @@ snapshots:
 
   shellwords@0.1.1: {}
 
-  shiki@4.6.0:
+  shiki@4.6.1:
     dependencies:
-      '@shikijs/core': 4.6.0
-      '@shikijs/engine-javascript': 4.6.0
-      '@shikijs/engine-oniguruma': 4.6.0
-      '@shikijs/langs': 4.6.0
-      '@shikijs/themes': 4.6.0
-      '@shikijs/types': 4.6.0
+      '@shikijs/core': 4.6.1
+      '@shikijs/engine-javascript': 4.6.1
+      '@shikijs/engine-oniguruma': 4.6.1
+      '@shikijs/langs': 4.6.1
+      '@shikijs/themes': 4.6.1
+      '@shikijs/types': 4.6.1
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
 
