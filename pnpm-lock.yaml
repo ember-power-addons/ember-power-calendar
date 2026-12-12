@@ -281,7 +281,7 @@ importers:
         version: 9.1.0
       ember-power-calendar-moment:
         specifier: ^1.0.4
-        version: 1.0.4(@babel/core@8.1.5)(@glint/template@1.11.1)(ember-power-calendar@2.0.2(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0))(moment@2.31.0)(supports-color@11.0.0)
+        version: 1.0.4(@babel/core@8.1.5)(@glint/template@1.11.1)(ember-power-calendar@2.0.3(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0))(moment@2.31.0)(supports-color@11.0.0)
       ember-qunit:
         specifier: ^9.2.1
         version: 9.2.1(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(qunit@3.0.0)
@@ -376,8 +376,8 @@ importers:
         specifier: ^7.29.13
         version: 7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))
       '@babel/plugin-proposal-decorators':
-        specifier: ^7.29.0
-        version: 7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(supports-color@11.0.0)
+        specifier: ^8.1.5
+        version: 8.1.5(@babel/core@7.29.17(supports-color@11.0.0))
       '@babel/plugin-transform-runtime':
         specifier: ^7.29.7
         version: 7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(supports-color@11.0.0)
@@ -808,6 +808,12 @@ packages:
     peerDependencies:
       '@babel/core': ^7.0.0-0
 
+  '@babel/plugin-proposal-decorators@8.1.5':
+    resolution: {integrity: sha512-k+1ZGp/0irQVLLlivK3reuoexrNvw5GPX4oORWJRpNa443ylDk3Soj5AAUaU4VwGMjk8tjL9tjiCZMoMjG5mRA==}
+    engines: {node: ^22.18.0 || >=24.11.0}
+    peerDependencies:
+      '@babel/core': ^8.0.0
+
   '@babel/plugin-proposal-private-property-in-object@7.21.0-placeholder-for-preset-env.2':
     resolution: {integrity: sha512-SOSkfJDddaM7mak6cPEpswyTRnuRltl429hMraQEglW+OkovnCzsiszTmsrlY//qLFjCpQDFRvjdm2wA5pPm9w==}
     engines: {node: '>=6.9.0'}
@@ -819,6 +825,12 @@ packages:
     engines: {node: '>=6.9.0'}
     peerDependencies:
       '@babel/core': ^7.0.0-0
+
+  '@babel/plugin-syntax-decorators@8.1.5':
+    resolution: {integrity: sha512-Xr+YbVNnDDS5r3ikNN3kqEk5UX7SO2hZ0KI1tXKMtKSnndwvOEXFxAIApq2qyFQ4lzbE2akx5AyE0pw7pJBZAA==}
+    engines: {node: ^22.18.0 || >=24.11.0}
+    peerDependencies:
+      '@babel/core': ^8.0.0
 
   '@babel/plugin-syntax-dynamic-import@7.8.3':
     resolution: {integrity: sha512-5gdGbFon+PszYzqs83S3E5mpi7/y/8M9eC90MRTZfduQOYW76ig6SOSPNe41IG5LoP3FGBn2N0RjVDSQiS94kQ==}
@@ -3761,8 +3773,8 @@ packages:
       moment-timezone:
         optional: true
 
-  ember-power-calendar@2.0.2:
-    resolution: {integrity: sha512-jeZouGdBsbxiXv8voAU2lyUODkqI287sLCq4WelUnkBpgx8I4S8xayidB/VjDRkPwBzt8LSU1HJF7HeQMeCSlQ==}
+  ember-power-calendar@2.0.3:
+    resolution: {integrity: sha512-TzfHQQIFrnzS0T+JeQvEePQwN0ZjkfUGUUY7/JczlrFADHB9NSJGkn8xr/IujzMQlMNNo8VFfbZAMRzSRFJvyw==}
     peerDependencies:
       '@ember/test-helpers': ^5.0.0
       '@glimmer/component': ^2.0.0
@@ -7146,6 +7158,17 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@babel/helper-create-class-features-plugin@8.1.5(@babel/core@7.29.17(supports-color@11.0.0))':
+    dependencies:
+      '@babel/core': 7.29.17(supports-color@11.0.0)
+      '@babel/helper-annotate-as-pure': 8.1.5
+      '@babel/helper-member-expression-to-functions': 8.1.5
+      '@babel/helper-optimise-call-expression': 8.1.5
+      '@babel/helper-replace-supers': 8.1.5(@babel/core@7.29.17(supports-color@11.0.0))
+      '@babel/helper-skip-transparent-expression-wrappers': 8.1.5
+      '@babel/traverse': 8.1.5
+      verkit: 0.5.0
+
   '@babel/helper-create-class-features-plugin@8.1.5(@babel/core@8.1.5)':
     dependencies:
       '@babel/core': 8.1.5
@@ -7294,6 +7317,13 @@ snapshots:
       '@babel/traverse': 7.29.17(supports-color@11.0.0)
     transitivePeerDependencies:
       - supports-color
+
+  '@babel/helper-replace-supers@8.1.5(@babel/core@7.29.17(supports-color@11.0.0))':
+    dependencies:
+      '@babel/core': 7.29.17(supports-color@11.0.0)
+      '@babel/helper-member-expression-to-functions': 8.1.5
+      '@babel/helper-optimise-call-expression': 8.1.5
+      '@babel/traverse': 8.1.5
 
   '@babel/helper-replace-supers@8.1.5(@babel/core@8.1.5)':
     dependencies:
@@ -7456,6 +7486,13 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@babel/plugin-proposal-decorators@8.1.5(@babel/core@7.29.17(supports-color@11.0.0))':
+    dependencies:
+      '@babel/core': 7.29.17(supports-color@11.0.0)
+      '@babel/helper-create-class-features-plugin': 8.1.5(@babel/core@7.29.17(supports-color@11.0.0))
+      '@babel/helper-plugin-utils': 8.1.5(@babel/core@7.29.17(supports-color@11.0.0))
+      '@babel/plugin-syntax-decorators': 8.1.5(@babel/core@7.29.17(supports-color@11.0.0))
+
   '@babel/plugin-proposal-private-property-in-object@7.21.0-placeholder-for-preset-env.2(@babel/core@7.29.17(supports-color@11.0.0))':
     dependencies:
       '@babel/core': 7.29.17(supports-color@11.0.0)
@@ -7473,6 +7510,11 @@ snapshots:
     dependencies:
       '@babel/core': 8.1.5
       '@babel/helper-plugin-utils': 7.29.17
+
+  '@babel/plugin-syntax-decorators@8.1.5(@babel/core@7.29.17(supports-color@11.0.0))':
+    dependencies:
+      '@babel/core': 7.29.17(supports-color@11.0.0)
+      '@babel/helper-plugin-utils': 8.1.5(@babel/core@7.29.17(supports-color@11.0.0))
 
   '@babel/plugin-syntax-dynamic-import@7.8.3(@babel/core@7.29.17(supports-color@11.0.0))':
     dependencies:
@@ -11622,11 +11664,11 @@ snapshots:
       - '@glint/template'
       - supports-color
 
-  ember-power-calendar-moment@1.0.4(@babel/core@8.1.5)(@glint/template@1.11.1)(ember-power-calendar@2.0.2(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0))(moment@2.31.0)(supports-color@11.0.0):
+  ember-power-calendar-moment@1.0.4(@babel/core@8.1.5)(@glint/template@1.11.1)(ember-power-calendar@2.0.3(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0))(moment@2.31.0)(supports-color@11.0.0):
     dependencies:
       '@embroider/addon-shim': 1.11.0
       '@embroider/macros': 1.21.4(@babel/core@8.1.5)(@glint/template@1.11.1)(supports-color@11.0.0)
-      ember-power-calendar: 2.0.2(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0)
+      ember-power-calendar: 2.0.3(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0)
     optionalDependencies:
       moment: 2.31.0
     transitivePeerDependencies:
@@ -11634,7 +11676,7 @@ snapshots:
       - '@glint/template'
       - supports-color
 
-  ember-power-calendar@2.0.2(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0):
+  ember-power-calendar@2.0.3(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1))(supports-color@11.0.0):
     dependencies:
       '@ember/test-helpers': 5.8.1(@babel/core@8.1.5)
       '@embroider/addon-shim': 1.11.0
@@ -11642,7 +11684,7 @@ snapshots:
       '@glimmer/component': 2.2.1
       decorator-transforms: 2.4.0(@babel/core@8.1.5)
       ember-concurrency: 5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1)
-      ember-element-helper: 0.8.8
+      ember-element-helper: 1.0.0(@babel/core@8.1.5)(@glint/template@1.11.1)(supports-color@11.0.0)
       ember-modifier: 4.3.0(@babel/core@8.1.5)
       ember-truth-helpers: 5.0.0
     transitivePeerDependencies:
